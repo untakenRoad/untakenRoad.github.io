@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lu Wang</title>
+  <style>
+    :root { color-scheme: light; --blue: #4d78aa; --ink: #161a21; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e2e2e2; color: var(--ink); font: 16px/1.5 Georgia, "Times New Roman", serif; }
+    main { max-width: 800px; margin: 48px auto; padding: 48px 54px 56px; background: #fff; }
+    a { color: #315e95; text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    h1, h2, .role { color: var(--blue); }
+    h1 { margin: 0 0 16px; font-size: 25px; line-height: 1.15; }
+    h2 { margin: 0 0 12px; border-bottom: 1px solid #c8c8c8; font-size: 19px; line-height: 1.4; }
+    p { margin: 0 0 12px; }
+    header { display: flex; justify-content: space-between; gap: 30px; margin-bottom: 56px; }
+    .portrait { width: 150px; height: 150px; object-fit: cover; }
+    .placeholder { color: #757b82; }
+    section { margin-top: 28px; }
+    .publication { display: flex; gap: 24px; align-items: center; margin-top: 24px; }
+    .thumb { width: 150px; padding: 35px; background: #eaf0f6; text-align: center; }
+    .paper-title { font-weight: bold; }
+    @media (max-width: 600px) {
+      main { margin: 0; padding: 32px 24px; }
+      .portrait { width: 96px; height: 96px; }
+      .publication { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Lu Wang</h1>
+      <p class="placeholder">Position and affiliation to be added</p>
+      <p>GitHub: <a href="https://github.com/untakenRoad">untakenRoad</a></p>
+    </div>
+    <img class="portrait" src="https://github.com/untakenRoad.png" alt="Lu Wang's GitHub profile image">
+  </header>
+  <section>
+    <h2>Biography</h2>
+    <p class="placeholder">Biography, research interests, and contact details to be added.</p>
+  </section>
+  <section>
+    <h2>Publications &amp; Preprints</h2>
+    <article class="publication">
+      <div class="thumb">DJT</div>
+      <div>
+        <div class="paper-title">Unifying Latent Denoiser with Decoder Makes Robust Image Generation</div>
+        <div>ICLR 2027</div>
+        <div>
+          [<a href="https://djt-gen.github.io/">Project Page</a>]
+          [<a href="https://github.com/untakenRoad/DJT">Code</a>]
+          [<a href="https://huggingface.co/untakenRoad/DJT">Model</a>]
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
