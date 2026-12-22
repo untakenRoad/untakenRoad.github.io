@@ -15,15 +15,24 @@
     h1 { margin: 0 0 16px; font-size: 25px; line-height: 1.15; }
     h2 { margin: 0 0 12px; border-bottom: 1px solid #c8c8c8; font-size: 19px; line-height: 1.4; }
     p { margin: 0 0 12px; }
-    header { display: flex; justify-content: space-between; gap: 30px; margin-bottom: 56px; }
-    .portrait { width: 150px; height: 150px; object-fit: cover; }
-    .placeholder { color: #757b82; }
+    header { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; margin-bottom: 32px; }
+    .profile { min-width: 0; }
+    .role { font-weight: bold; margin-bottom: 4px; }
+    .contact { overflow-wrap: anywhere; margin-bottom: 0; }
+    .portrait { width: 150px; height: 150px; flex-shrink: 0; object-fit: cover; }
     section { margin-top: 28px; }
-    .publication { display: flex; gap: 24px; align-items: center; margin-top: 24px; }
-    .thumb { width: 150px; padding: 35px; background: #eaf0f6; text-align: center; }
+    .publication, .project { display: flex; gap: 24px; align-items: center; margin-top: 24px; }
+    .thumb { display: block; width: 200px; max-width: 100%; height: auto; flex-shrink: 0; }
     .paper-title { font-weight: bold; }
+    .project { flex-wrap: wrap; row-gap: 16px; }
+    .project-details { flex: 1 1 300px; }
+    .project h3 { margin: 0 0 8px; font-size: 17px; }
+    .project p:last-child { margin-bottom: 0; }
+    .project-date { margin-left: 8px; color: #606873; font-size: 15px; font-weight: normal; white-space: nowrap; }
+    .project-media { width: 100%; max-width: 320px; height: auto; aspect-ratio: 320 / 210; object-fit: cover; margin-inline: auto; }
     @media (max-width: 600px) {
       main { margin: 0; padding: 32px 24px; }
+      header { flex-direction: column; gap: 16px; }
       .portrait { width: 96px; height: 96px; }
       .publication { flex-direction: column; align-items: flex-start; }
     }
@@ -32,22 +41,33 @@
 <body>
 <main>
   <header>
-    <div>
+    <div class="profile">
       <h1>Lu Wang</h1>
-      <p class="placeholder">Position and affiliation to be added</p>
-      <p>GitHub: <a href="https://github.com/untakenRoad">untakenRoad</a></p>
+      <p class="role">Ph.D candidate</p>
+      <p>
+        Room 330, Academy 2 Building<br>
+        School of Electronic, Electrical and Communication Engineering<br>
+        University of Chinese Academy of Sciences<br>
+        Beijing, China, 101408.
+      </p>
+      <p class="contact">
+        Email: <a href="mailto:wanglu243@mails.ucas.ac.cn">wanglu243@mails.ucas.ac.cn</a>;<br>
+        Github: <a href="https://github.com/untakenRoad">https://github.com/untakenRoad</a>
+      </p>
     </div>
     <img class="portrait" src="https://github.com/untakenRoad.png" alt="Lu Wang's GitHub profile image">
   </header>
   <section>
     <h2>Biography</h2>
-    <p class="placeholder">Biography, research interests, and contact details to be added.</p>
+    <p>I am a Ph.D candidate of LAMP in the School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, advised by Prof. Qixiang Ye. I got a B.E. degree in BUAA in 2024.</p>
+    <p>My research interests include generative models.</p>
   </section>
   <section>
-    <h2>Publications &amp; Preprints</h2>
+    <h2>Publications</h2>
     <article class="publication">
-      <div class="thumb">DJT</div>
+      <img class="thumb" src="assets/djt-overview.png" width="1000" height="468" alt="Overview of DJT: overall architecture, denoising branch, and decoding branch">
       <div>
+        <div><u>Lu Wang</u>, Tianren Ma, Mu Zhang, Qixiang Ye</div>
         <div class="paper-title">Unifying Latent Denoiser with Decoder Makes Robust Image Generation</div>
         <div>ICLR 2027</div>
         <div>
@@ -55,6 +75,17 @@
           [<a href="https://github.com/untakenRoad/DJT">Code</a>]
           [<a href="https://huggingface.co/untakenRoad/DJT">Model</a>]
         </div>
+      </div>
+    </article>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <article class="project">
+      <img class="project-media" src="assets/pipeline-robot.gif" width="738" height="432" loading="lazy" alt="Animated demonstration of the pipeline robot moving through a transparent pipe">
+      <div class="project-details">
+        <h3>Pipeline Robot <span class="project-date"><time datetime="2022-11">202211</time>-<time datetime="2023-05">202305</time></span></h3>
+        <p>I led a three-member team to design and build a pipeline robot. I was primarily responsible for developing the embedded software on STM32 and writing the code to control the robot's movement.</p>
+        <p>The project won First Prize in the Beijing &ldquo;Internet+&rdquo; Competition and the Grand Prize in the Beijing &ldquo;Challenge Cup&rdquo; Competition, with me as the first author in both.</p>
       </div>
     </article>
   </section>
